@@ -77,3 +77,7 @@ http post :9200/_reindex <<EOF
 }
 EOF
 ```
+6. Remove the backup index after confirming data looks good:
+```
+http delete :9200/backup_searcher
+```
